@@ -1,0 +1,501 @@
+import React, { useState } from 'react';
+import { motion } from 'framer-motion';
+import { useForm } from 'react-hook-form';
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Clock,
+  Send,
+  CheckCircle,
+  Linkedin,
+  Twitter,
+  Github,
+  MessageSquare,
+  Users,
+  Zap,
+  Edit,
+  HelpCircle,
+  Info,
+  ArrowRight,
+} from 'lucide-react';
+
+interface FormData {
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone: string;
+  company: string;
+  role: string;
+  subject: string;
+  projectBudget: string;
+  projectDescription: string;
+}
+
+const Contact = () => {
+  const [isSubmitted, setIsSubmitted] = useState(false);
+  const { register, handleSubmit, formState: { errors }, reset } = useForm<FormData>();
+
+  const onSubmit = async (data: FormData) => {
+    console.log('Form submitted:', data);
+    setIsSubmitted(true);
+    reset();
+    
+    setTimeout(() => {
+      setIsSubmitted(false);
+    }, 3000);
+  };
+
+  const contactInfo = [
+    {
+      icon: Mail,
+      title: 'Email Us',
+      details: 'info@qubixa.com',
+      description: 'Send us an email and we\'ll respond within 24 hours',
+    },
+    {
+      icon: Phone,
+      title: 'Call Us',
+      details: '+91 98765 43210',
+      description: 'Available Monday to Friday, 9 AM to 6 PM IST',
+    },
+    {
+      icon: MapPin,
+      title: 'Visit Us',
+      details: 'Mumbai, Maharashtra, India',
+      description: 'Remote-first company based in Mumbai',
+    },
+    {
+      icon: Clock,
+      title: 'Business Hours',
+      details: '9:00 AM - 6:00 PM IST',
+      description: 'Monday to Friday (Remote Support)',
+    },
+  ];
+
+  const socialLinks = [
+    { icon: Linkedin, href: '#', label: 'LinkedIn' },
+    { icon: Twitter, href: '#', label: 'Twitter' },
+    { icon: Github, href: '#', label: 'GitHub' },
+  ];
+
+  return (
+    <div className="min-h-screen bg-background-light dark:bg-background-dark font-sora text-text-light dark:text-text-dark">
+      {/* Hero Section with Background Image */}
+      <section 
+        className="h-[700px] relative bg-cover bg-center bg-no-repeat flex items-center justify-center"
+        style={{
+          backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80")'
+        }}
+      >
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/90 to-primary-700/90"></div>
+        <div className="relative max-w-4xl mx-auto px-4 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="text-white"
+          >
+            <h1 className="font-syne font-bold text-5xl lg:text-6xl mb-6 leading-tight">
+              Get in{' '}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-primary-200">
+                Touch
+              </span>
+            </h1>
+            <p className="font-sora text-xl text-white/90 leading-relaxed max-w-3xl mx-auto">
+              Ready to transform your business with innovative technology solutions? 
+              Let's discuss your project and explore how we can help you achieve your goals.
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Contact Form & Info Section */}
+      <section className="py-16 bg-background-light dark:bg-background-dark">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-16">
+            {/* Contact Form - Left Column (2/3 width) */}
+            <div className="lg:col-span-2">
+              {isSubmitted ? (
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  className="bg-primary-50 border border-primary-200 p-6 rounded-2xl text-center"
+                >
+                  <CheckCircle className="text-primary-600 mx-auto mb-4" size={48} />
+                  <h3 className="font-syne font-semibold text-xl text-primary-800 mb-2">
+                    Message Sent Successfully!
+                  </h3>
+                  <p className="font-sora text-primary-700">
+                    Thank you for contacting us. We'll respond within 24 hours.
+                  </p>
+                </motion.div>
+              ) : (
+                <form onSubmit={handleSubmit(onSubmit)}>
+                  <div className="space-y-12">
+                    {/* Section 01: Tell Us About Yourself */}
+                    <div>
+                      <h2 className="text-base font-semibold leading-7 font-syne">
+                        <span className="text-primary">01.</span> Tell Us About Yourself
+                      </h2>
+                      <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-6">
+                        <div className="sm:col-span-3">
+                          <label className="block text-sm font-medium leading-6 font-sora" htmlFor="first-name">
+                            First Name
+                          </label>
+                          <div className="mt-2">
+                            <input
+                              {...register('firstName', { required: 'First name is required' })}
+                              className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                              id="first-name"
+                              placeholder="John"
+                              type="text"
+                            />
+                            {errors.firstName && (
+                              <p className="mt-1 text-sm text-red-600 font-sora">{errors.firstName.message}</p>
+                            )}
+                          </div>
+                        </div>
+                        <div className="sm:col-span-3">
+                          <label className="block text-sm font-medium leading-6 font-sora" htmlFor="last-name">
+                            Last Name
+                          </label>
+                          <div className="mt-2">
+                            <input
+                              {...register('lastName', { required: 'Last name is required' })}
+                              className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                              id="last-name"
+                              placeholder="Doe"
+                              type="text"
+                            />
+                            {errors.lastName && (
+                              <p className="mt-1 text-sm text-red-600 font-sora">{errors.lastName.message}</p>
+                            )}
+                          </div>
+                        </div>
+                        <div className="sm:col-span-3">
+                          <label className="block text-sm font-medium leading-6 font-sora" htmlFor="email">
+                            Email Address
+                          </label>
+                          <div className="mt-2">
+                            <input
+                              {...register('email', {
+                                required: 'Email is required',
+                                pattern: {
+                                  value: /^\S+@\S+$/i,
+                                  message: 'Invalid email address',
+                                },
+                              })}
+                              className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                              id="email"
+                              placeholder="doe@mydomain.com"
+                              type="email"
+                            />
+                            {errors.email && (
+                              <p className="mt-1 text-sm text-red-600 font-sora">{errors.email.message}</p>
+                            )}
+                          </div>
+                        </div>
+                        <div className="sm:col-span-3">
+                          <label className="block text-sm font-medium leading-6 font-sora" htmlFor="phone">
+                            Phone
+                          </label>
+                          <div className="mt-2">
+                            <input
+                              {...register('phone')}
+                              className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                              id="phone"
+                              placeholder="Enter your phone number"
+                              type="tel"
+                            />
+                          </div>
+                        </div>
+                        <div className="sm:col-span-3">
+                          <label className="block text-sm font-medium leading-6 font-sora" htmlFor="company">
+                            Company
+                          </label>
+                          <div className="mt-2">
+                            <input
+                              {...register('company')}
+                              className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                              id="company"
+                              placeholder="Enter your company name"
+                              type="text"
+                            />
+                          </div>
+                        </div>
+                        <div className="sm:col-span-3">
+                          <label className="block text-sm font-medium leading-6 font-sora" htmlFor="role">
+                            Role
+                          </label>
+                          <div className="mt-2">
+                            <input
+                              {...register('role')}
+                              className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                              id="role"
+                              placeholder="Enter your role"
+                              type="text"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Section 02: What Can We Help You With? */}
+                    <div>
+                      <h2 className="text-base font-semibold leading-7 font-syne">
+                        <span className="text-primary">02.</span> What Can We Help You With?
+                      </h2>
+                      <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-6">
+                        <div className="sm:col-span-3">
+                          <label className="block text-sm font-medium leading-6 font-sora" htmlFor="subject">
+                            Subject
+                          </label>
+                          <div className="mt-2">
+                            <input
+                              {...register('subject', { required: 'Subject is required' })}
+                              className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                              id="subject"
+                              placeholder="Web Designer"
+                              type="text"
+                            />
+                            {errors.subject && (
+                              <p className="mt-1 text-sm text-red-600 font-sora">{errors.subject.message}</p>
+                            )}
+                          </div>
+                        </div>
+                        <div className="sm:col-span-3">
+                          <label className="block text-sm font-medium leading-6 font-sora" htmlFor="project-budget">
+                            Project Budget
+                          </label>
+                          <div className="mt-2">
+                            <input
+                              {...register('projectBudget')}
+                              className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                              id="project-budget"
+                              placeholder="Enter your budget"
+                              type="text"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Section 03: Tell Us About Your Project */}
+                    <div>
+                      <h2 className="text-base font-semibold leading-7 font-syne">
+                        <span className="text-primary">03.</span> Tell Us About Your Project
+                      </h2>
+                      <div className="mt-8">
+                        <label className="block text-sm font-medium leading-6 font-sora" htmlFor="project-description">
+                          Project Description
+                        </label>
+                        <div className="mt-2">
+                          <textarea
+                            {...register('projectDescription', { required: 'Project description is required' })}
+                            className="block w-full rounded-md border-0 py-2.5 px-3 bg-background-light dark:bg-background-dark ring-1 ring-inset ring-border-light dark:ring-border-dark placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 font-sora"
+                            id="project-description"
+                            placeholder="Your Message"
+                            rows={4}
+                          />
+                          {errors.projectDescription && (
+                            <p className="mt-1 text-sm text-red-600 font-sora">{errors.projectDescription.message}</p>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Submit Button */}
+                    <div className="mt-10 relative">
+                      <motion.button
+                        whileHover={{ scale: 1.02 }}
+                        whileTap={{ scale: 0.98 }}
+                        type="submit"
+                        className="w-full flex justify-center py-4 px-4 border border-primary rounded-full shadow-sm text-sm font-semibold text-primary bg-transparent hover:bg-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:text-primary dark:hover:text-white transition-colors duration-300 font-sora"
+                      >
+                        Submit Now
+                      </motion.button>
+                      <div className="absolute right-0 top-0 bottom-0 flex items-center pr-4 pointer-events-none">
+                        <Edit className="text-text-light dark:text-text-dark" size={20} />
+                      </div>
+                    </div>
+                  </div>
+                </form>
+              )}
+            </div>
+
+            {/* Right Column - Contact Information */}
+            <div className="space-y-12">
+              {/* Support Request */}
+              <div>
+                <h3 className="text-lg font-bold font-syne">Support Request</h3>
+                <p className="mt-2 text-sm text-gray-600 dark:text-gray-400 font-sora">
+                  Our experts are ready to answer your questions.
+                </p>
+                <a className="mt-4 inline-flex items-center text-sm font-semibold text-primary group font-sora" href="#">
+                  Get Support
+                  <ArrowRight size={16} className="ml-1 transform group-hover:translate-x-1 transition-transform duration-200" />
+                </a>
+              </div>
+
+              <hr className="border-border-light dark:border-border-dark" />
+
+              {/* Need Help? */}
+              <div>
+                <div className="flex items-center">
+                  <div className="w-10 h-10 rounded-full border border-primary flex items-center justify-center">
+                    <HelpCircle className="text-primary" size={20} />
+                  </div>
+                  <h3 className="ml-4 text-lg font-bold font-syne">Need Help?</h3>
+                </div>
+                <p className="mt-2 text-sm text-gray-600 dark:text-gray-400 font-sora">
+                  For technical questions or billing questions, please contact Customer Care.
+                </p>
+                <a className="mt-4 inline-flex items-center text-sm font-semibold text-primary group font-sora" href="#">
+                  Help Center
+                  <ArrowRight size={16} className="ml-1 transform group-hover:translate-x-1 transition-transform duration-200" />
+                </a>
+              </div>
+
+              <hr className="border-border-light dark:border-border-dark" />
+
+              {/* Need More Info? */}
+              <div>
+                <div className="flex items-center">
+                  <div className="w-10 h-10 rounded-full border border-primary flex items-center justify-center">
+                    <Info className="text-primary" size={20} />
+                  </div>
+                  <h3 className="ml-4 text-lg font-bold font-syne">Need More Info?</h3>
+                </div>
+                <p className="mt-2 text-sm text-gray-600 dark:text-gray-400 font-sora">
+                  For technical questions or billing questions, please contact Customer Care.
+                </p>
+                <a className="mt-4 inline-flex items-center text-sm font-semibold text-primary group font-sora" href="#">
+                  Legality Guide
+                  <ArrowRight size={16} className="ml-1 transform group-hover:translate-x-1 transition-transform duration-200" />
+                </a>
+              </div>
+
+              {/* Contact Information Cards */}
+              <div className="space-y-6 pt-8">
+                {contactInfo.map((info, index) => (
+                  <motion.div
+                    key={info.title}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.6, delay: index * 0.1 }}
+                    className="flex items-start space-x-4 p-4 bg-background-light dark:bg-background-dark rounded-lg border border-border-light dark:border-border-dark"
+                  >
+                    <div className="w-12 h-12 bg-gradient-to-r from-primary to-primary-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <info.icon className="text-primary-600" size={20} />
+                    </div>
+                    <div>
+                      <h3 className="font-syne font-semibold text-lg text-primary-600 dark:text-text-dark mb-1">
+                        {info.title}
+                      </h3>
+                      <p className="font-sora font-medium text-primary mb-2">
+                        {info.details}
+                      </p>
+                      <p className="font-sora text-sm text-gray-600 dark:text-gray-400">
+                        {info.description}
+                      </p>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+
+              {/* Social Links */}
+              <div className="pt-8 border-t border-border-light dark:border-border-dark">
+                <h3 className="font-syne font-semibold text-lg text-text-light dark:text-text-dark mb-4">
+                  Follow Us
+                </h3>
+                <div className="flex space-x-4">
+                  {socialLinks.map((social) => (
+                    <motion.a
+                      key={social.label}
+                      href={social.href}
+                      whileHover={{ scale: 1.1 }}
+                      whileTap={{ scale: 0.95 }}
+                      className="w-12 h-12 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark rounded-xl flex items-center justify-center text-text-light dark:text-text-dark hover:bg-primary hover:text-white transition-all duration-300"
+                      aria-label={social.label}
+                    >
+                      <social.icon size={20} />
+                    </motion.a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="py-20 bg-neutral-50 dark:bg-gray-900">
+        <div className="max-w-7xl mx-auto px-4">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="text-center mb-16"
+          >
+            <h2 className="font-syne font-bold text-4xl text-text-light dark:text-text-dark mb-6">
+              Frequently Asked Questions
+            </h2>
+            <p className="font-sora text-lg text-gray-600 dark:text-gray-400">
+              Quick answers to common questions about our services and processes
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {[
+              {
+                question: 'How long does a typical project take?',
+                answer: 'Project timelines vary based on complexity and scope. Simple web applications typically take 4-8 weeks, while complex enterprise solutions may take 3-6 months.',
+              },
+              {
+                question: 'Do you offer ongoing support and maintenance?',
+                answer: 'Yes, we provide comprehensive support and maintenance services for all our products and custom solutions.',
+              },
+              {
+                question: 'What technologies do you specialize in?',
+                answer: 'We specialize in modern web technologies including React, Next.js, Node.js, Python, and various databases.',
+              },
+              {
+                question: 'Can you work with our existing systems?',
+                answer: 'Absolutely! We have extensive experience integrating with existing systems and databases.',
+              },
+              {
+                question: 'What is your pricing model?',
+                answer: 'We offer flexible pricing models including fixed-price projects, hourly rates, and dedicated team options.',
+              },
+              {
+                question: 'Do you sign NDAs?',
+                answer: 'Yes, we strictly respect confidentiality and are happy to sign NDAs to protect your intellectual property.',
+              },
+            ].map((faq, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+                className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300"
+              >
+                <h3 className="font-syne font-semibold text-lg text-text-light dark:text-text-dark mb-3">
+                  {faq.question}
+                </h3>
+                <p className="font-sora text-gray-600 dark:text-gray-400 leading-relaxed">
+                  {faq.answer}
+                </p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default Contact;
