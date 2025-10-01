@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Linkedin, Twitter, Github } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Instagram, Facebook } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -13,12 +13,6 @@ const Footer = () => {
       { name: 'Products', path: '/products' },
       { name: 'Contact', path: '/contact' },
     ],
-    products: [
-      { name: 'Qubixa Asset Pro', path: '/products#asset-pro' },
-      { name: 'Qubixa Speech Pro', path: '/products#speech-pro' },
-      { name: 'AuditEase', path: '/products#auditease' },
-      { name: 'Student Hub', path: '/products#student-hub' },
-    ],
     services: [
       { name: 'Web Development', path: '/services#web' },
       { name: 'Desktop Apps', path: '/services#desktop' },
@@ -28,13 +22,25 @@ const Footer = () => {
   };
 
   const socialLinks = [
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Github, href: '#', label: 'GitHub' },
+    { 
+      icon: Linkedin, 
+      href: 'https://linkedin.com/company/qubixatech', 
+      label: 'LinkedIn' 
+    },
+    { 
+      icon: Instagram, 
+      href: 'https://www.instagram.com/qubixatech?utm_source=qr&igsh=MTZrcW5kcGE1bTV4eA==', 
+      label: 'Instagram' 
+    },
+    { 
+      icon: Facebook, 
+      href: 'https://www.facebook.com/qubixatech/', 
+      label: 'Facebook' 
+    },
   ];
 
   return (
-    <footer className="bg-neutral-900 text-white">
+    <footer className="bg-gradient-to-br from-slate-50 to-slate-100 text-gray-800 border-t border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Main Footer Content */}
         <div className="py-16">
@@ -48,53 +54,36 @@ const Footer = () => {
                   className="h-12 w-auto"
                 />
               </Link>
-              <p className="font-sora text-neutral-300 mb-6 leading-relaxed">
+              <p className="font-sora text-gray-600 mb-6 leading-relaxed">
                 Transforming business challenges into digital success through
                 innovative software solutions. We craft intelligent applications
                 that solve real-world problems.
               </p>
-              <div className="space-y-3">
+              {/* <div className="space-y-3">
                 <div className="flex items-center space-x-3">
-                  <Mail size={18} className="text-primary-400" />
-                  <span className="font-sora text-sm">info@qubixa.com</span>
+                  <Mail size={18} className="text-emerald-600" />
+                  <span className="font-sora text-sm text-gray-700">sales@qubixatech.com</span>
                 </div>
                 <div className="flex items-center space-x-3">
-                  <Phone size={18} className="text-primary-400" />
-                  <span className="font-sora text-sm">+91 98765 43210</span>
+                  <Phone size={18} className="text-emerald-600" />
+                  <span className="font-sora text-sm text-gray-700">+91 8369690693</span>
                 </div>
                 <div className="flex items-center space-x-3">
-                  <MapPin size={18} className="text-primary-400" />
-                  <span className="font-sora text-sm">Mumbai, India</span>
+                  <MapPin size={18} className="text-emerald-600" />
+                  <span className="font-sora text-sm text-gray-700">Mumbai, India</span>
                 </div>
-              </div>
+              </div> */}
             </div>
 
             {/* Company Links */}
             <div>
-              <h3 className="font-syne font-semibold text-lg mb-6">Company</h3>
+              <h3 className="font-syne font-semibold text-lg mb-6 text-gray-900">Company</h3>
               <ul className="space-y-3">
                 {footerLinks.company.map((link) => (
                   <li key={link.path}>
                     <Link
                       to={link.path}
-                      className="font-sora text-neutral-300 hover:text-primary-400 transition-colors duration-300"
-                    >
-                      {link.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Products */}
-            <div>
-              <h3 className="font-syne font-semibold text-lg mb-6">Products</h3>
-              <ul className="space-y-3">
-                {footerLinks.products.map((link) => (
-                  <li key={link.path}>
-                    <Link
-                      to={link.path}
-                      className="font-sora text-neutral-300 hover:text-primary-400 transition-colors duration-300"
+                      className="font-sora text-gray-600 hover:text-emerald-600 transition-colors duration-300"
                     >
                       {link.name}
                     </Link>
@@ -105,13 +94,13 @@ const Footer = () => {
 
             {/* Services */}
             <div>
-              <h3 className="font-syne font-semibold text-lg mb-6">Services</h3>
+              <h3 className="font-syne font-semibold text-lg mb-6 text-gray-900">Services</h3>
               <ul className="space-y-3">
                 {footerLinks.services.map((link) => (
                   <li key={link.path}>
                     <Link
                       to={link.path}
-                      className="font-sora text-neutral-300 hover:text-primary-400 transition-colors duration-300"
+                      className="font-sora text-gray-600 hover:text-emerald-600 transition-colors duration-300"
                     >
                       {link.name}
                     </Link>
@@ -119,38 +108,53 @@ const Footer = () => {
                 ))}
               </ul>
             </div>
+
+            {/* Contact Info */}
+            <div>
+              <h3 className="font-syne font-semibold text-lg mb-6 text-gray-900">Contact Info</h3>
+              <div className="space-y-4">
+                <div className="flex items-start space-x-3">
+                  <Mail size={18} className="text-emerald-600 mt-0.5 flex-shrink-0" />
+                  <div>
+                    <p className="font-sora text-sm font-medium text-gray-900">Email</p>
+                    <a 
+                      href="mailto:sales@qubixatech.com" 
+                      className="font-sora text-sm text-gray-600 hover:text-emerald-600 transition-colors duration-300"
+                    >
+                      sales@qubixatech.com
+                    </a>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-3">
+                  <Phone size={18} className="text-emerald-600 mt-0.5 flex-shrink-0" />
+                  <div>
+                    <p className="font-sora text-sm font-medium text-gray-900">Phone</p>
+                    <a 
+                      href="tel:+918369690693" 
+                      className="font-sora text-sm text-gray-600 hover:text-emerald-600 transition-colors duration-300"
+                    >
+                      +91 8369690693
+                    </a>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-3">
+                  <MapPin size={18} className="text-emerald-600 mt-0.5 flex-shrink-0" />
+                  <div>
+                    <p className="font-sora text-sm font-medium text-gray-900">Location</p>
+                    <p className="font-sora text-sm text-gray-600">
+                      Mumbai, India
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        {/* Newsletter Section */}
-        {/* <div className="border-t border-neutral-800 py-12">
-          <div className="max-w-lg mx-auto text-center">
-            <h3 className="font-syne font-semibold text-xl mb-4">
-              Stay Updated
-            </h3>
-            <p className="font-sora text-neutral-300 mb-6">
-              Subscribe to our newsletter for the latest updates and insights.
-            </p>
-            <form className="flex flex-col sm:flex-row gap-3">
-              <input
-                type="email"
-                placeholder="Enter your email"
-                className="flex-1 px-4 py-3 bg-neutral-800 border border-neutral-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 font-sora"
-              />
-              <button
-                type="submit"
-                className="px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors duration-300 font-sora font-medium"
-              >
-                Subscribe
-              </button>
-            </form>
-          </div>
-        </div> */}
-
         {/* Bottom Footer */}
-        <div className="border-t border-neutral-800 py-8">
+        <div className="border-t border-slate-300 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="font-sora text-neutral-400 text-sm">
+            <p className="font-sora text-gray-500 text-sm">
               © {currentYear} Qubixa. All rights reserved.
             </p>
             <div className="flex items-center space-x-6">
@@ -158,9 +162,11 @@ const Footer = () => {
                 <motion.a
                   key={social.label}
                   href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
-                  className="text-neutral-400 hover:text-primary-400 transition-colors duration-300"
+                  className="text-gray-500 hover:text-emerald-600 transition-colors duration-300"
                   aria-label={social.label}
                 >
                   <social.icon size={20} />
@@ -175,3 +181,171 @@ const Footer = () => {
 };
 
 export default Footer;
+
+
+// import React from 'react';
+// import { Link } from 'react-router-dom';
+// import { motion } from 'framer-motion';
+// import { Mail, Phone, MapPin, Linkedin, Instagram, Facebook } from 'lucide-react';
+
+// const Footer = () => {
+//   const currentYear = new Date().getFullYear();
+
+//   const footerLinks = {
+//     company: [
+//       { name: 'About Us', path: '/about' },
+//       { name: 'Our Services', path: '/services' },
+//       { name: 'Products', path: '/products' },
+//       { name: 'Contact', path: '/contact' },
+//     ],
+//     products: [
+//       { name: 'Qubixa Asset Pro', path: '/products#asset-pro' },
+//       { name: 'Qubixa Speech Pro', path: '/products#speech-pro' },
+//       { name: 'AuditEase', path: '/products#auditease' },
+//       { name: 'Student Hub', path: '/products#student-hub' },
+//     ],
+//     services: [
+//       { name: 'Web Development', path: '/services#web' },
+//       { name: 'Desktop Apps', path: '/services#desktop' },
+//       { name: 'Backend Development', path: '/services#backend' },
+//       { name: 'Consulting', path: '/services#consulting' },
+//     ],
+//   };
+
+//   const socialLinks = [
+//     { 
+//       icon: Linkedin, 
+//       href: 'https://linkedin.com/company/qubixatech', 
+//       label: 'LinkedIn' 
+//     },
+//     { 
+//       icon: Instagram, 
+//       href: 'https://www.instagram.com/qubixatech?utm_source=qr&igsh=MTZrcW5kcGE1bTV4eA==', 
+//       label: 'Instagram' 
+//     },
+//     { 
+//       icon: Facebook, 
+//       href: 'https://www.facebook.com/qubixatech/', 
+//       label: 'Facebook' 
+//     },
+//   ];
+
+//   return (
+//     <footer className="bg-gradient-to-br from-slate-50 to-slate-100 text-gray-800 border-t border-slate-200">
+//       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+//         {/* Main Footer Content */}
+//         <div className="py-16">
+//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
+//             {/* Company Info */}
+//             <div className="lg:col-span-2">
+//               <Link to="/" className="flex items-center space-x-3 mb-6">
+//                 <img
+//                   src="/logo.png"
+//                   alt="Qubixa Logo"
+//                   className="h-12 w-auto"
+//                 />
+//               </Link>
+//               <p className="font-sora text-gray-600 mb-6 leading-relaxed">
+//                 Transforming business challenges into digital success through
+//                 innovative software solutions. We craft intelligent applications
+//                 that solve real-world problems.
+//               </p>
+//               <div className="space-y-3">
+//                 <div className="flex items-center space-x-3">
+//                   <Mail size={18} className="text-emerald-600" />
+//                   <span className="font-sora text-sm text-gray-700">sales@qubixatech.com</span>
+//                 </div>
+//                 <div className="flex items-center space-x-3">
+//                   <Phone size={18} className="text-emerald-600" />
+//                   <span className="font-sora text-sm text-gray-700">+91 8369690693</span>
+//                 </div>
+//                 <div className="flex items-center space-x-3">
+//                   <MapPin size={18} className="text-emerald-600" />
+//                   <span className="font-sora text-sm text-gray-700">Mumbai, India</span>
+//                 </div>
+//               </div>
+//             </div>
+
+//             {/* Company Links */}
+//             <div>
+//               <h3 className="font-syne font-semibold text-lg mb-6 text-gray-900">Company</h3>
+//               <ul className="space-y-3">
+//                 {footerLinks.company.map((link) => (
+//                   <li key={link.path}>
+//                     <Link
+//                       to={link.path}
+//                       className="font-sora text-gray-600 hover:text-emerald-600 transition-colors duration-300"
+//                     >
+//                       {link.name}
+//                     </Link>
+//                   </li>
+//                 ))}
+//               </ul>
+//             </div>
+
+//             {/* Products */}
+//             <div>
+//               <h3 className="font-syne font-semibold text-lg mb-6 text-gray-900">Products</h3>
+//               <ul className="space-y-3">
+//                 {footerLinks.products.map((link) => (
+//                   <li key={link.path}>
+//                     <Link
+//                       to={link.path}
+//                       className="font-sora text-gray-600 hover:text-emerald-600 transition-colors duration-300"
+//                     >
+//                       {link.name}
+//                     </Link>
+//                   </li>
+//                 ))}
+//               </ul>
+//             </div>
+
+//             {/* Services */}
+//             <div>
+//               <h3 className="font-syne font-semibold text-lg mb-6 text-gray-900">Services</h3>
+//               <ul className="space-y-3">
+//                 {footerLinks.services.map((link) => (
+//                   <li key={link.path}>
+//                     <Link
+//                       to={link.path}
+//                       className="font-sora text-gray-600 hover:text-emerald-600 transition-colors duration-300"
+//                     >
+//                       {link.name}
+//                     </Link>
+//                   </li>
+//                 ))}
+//               </ul>
+//             </div>
+//           </div>
+//         </div>
+
+//         {/* Bottom Footer */}
+//         <div className="border-t border-slate-300 py-8">
+//           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+//             <p className="font-sora text-gray-500 text-sm">
+//               © {currentYear} Qubixa. All rights reserved.
+//             </p>
+//             <div className="flex items-center space-x-6">
+//               {socialLinks.map((social) => (
+//                 <motion.a
+//                   key={social.label}
+//                   href={social.href}
+//                   target="_blank"
+//                   rel="noopener noreferrer"
+//                   whileHover={{ scale: 1.1 }}
+//                   whileTap={{ scale: 0.95 }}
+//                   className="text-gray-500 hover:text-emerald-600 transition-colors duration-300"
+//                   aria-label={social.label}
+//                 >
+//                   <social.icon size={20} />
+//                 </motion.a>
+//               ))}
+//             </div>
+//           </div>
+//         </div>
+//       </div>
+//     </footer>
+//   );
+// };
+
+// export default Footer;

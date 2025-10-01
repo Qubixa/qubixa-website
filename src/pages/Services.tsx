@@ -561,41 +561,203 @@ const Services = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-green-600 to-cyan-600 text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-          >
-            <h2 className="font-syne font-bold text-4xl lg:text-5xl mb-6">
-              Ready to Transform Your Business?
-            </h2>
-            <p className="font-sora text-xl text-white/90 mb-10 max-w-3xl mx-auto">
-              Let's discuss your project requirements and create a solution that drives your business forward.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                to="/contact"
-                className="inline-flex items-center justify-center px-8 py-4 bg-white text-green-600 font-sora font-semibold rounded-full hover:bg-neutral-100 transition-all duration-300 group"
-              >
-                Start Your Project
-                <ArrowRight
-                  size={20}
-                  className="ml-2 group-hover:translate-x-1 transition-transform"
-                />
-              </Link>
-              <Link
-                to="/about"
-                className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-sora font-semibold rounded-full hover:bg-white hover:text-green-600 transition-all duration-300"
-              >
-                Learn About Us
-              </Link>
-            </div>
-          </motion.div>
-        </div>
-      </section>
+    <section className="relative bg-tech">
+           <div className="absolute inset-0 bg-overlay"></div>
+           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
+             <div className="flex flex-col md:flex-row items-center justify-between gap-8 text-white">
+               <div className="md:w-3/5 text-center md:text-left">
+                 <h1 className="font-syne text-4xl md:text-5xl font-bold leading-tight">
+                   Ready to Transform {" "}
+                   <span className="text-primary-600">Your Business?</span>
+                 </h1>
+                 <p className="font-sora mt-4 text-lg text-gray-300">
+Let's discuss your project requirements and create a solution that drives your business forward.                 </p>
+               </div>
+               <div className="md:w-2/5 flex justify-center md:justify-end mt-8 md:mt-0 gap-10">
+                 <Link
+                   to="/contact"
+                   className="inline-block px-8 py-4 border-2 border-primary-600 text-primary font-syne font-semibold rounded-full hover:bg-primary hover:text-white transition-colors duration-300"
+                 >
+                   Start Your Project
+                 </Link>
+                  <Link
+                   to="/contact"
+                   className="inline-block px-8 py-4 border-2 border-primary-600 text-primary font-syne font-semibold rounded-full hover:bg-primary hover:text-white transition-colors duration-300"
+                 >
+                   Learn About Us
+                 </Link>
+               </div>
+             </div>
+             <div className="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-20">
+               <svg
+                 fill="none"
+                 height="200"
+                 viewBox="0 0 200 200"
+                 width="200"
+                 xmlns="http://www.w3.org/2000/svg"
+               >
+                 <g>
+                   <circle
+                     cx="100"
+                     cy="40"
+                     r="10"
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                   ></circle>
+                   <circle
+                     cx="150"
+                     cy="70"
+                     r="10"
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                   ></circle>
+                   <circle
+                     cx="150"
+                     cy="130"
+                     r="10"
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                   ></circle>
+                   <circle
+                     cx="100"
+                     cy="160"
+                     r="10"
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                   ></circle>
+                   <circle
+                     cx="50"
+                     cy="130"
+                     r="10"
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                   ></circle>
+                   <circle
+                     cx="50"
+                     cy="70"
+                     r="10"
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                   ></circle>
+                   <circle
+                     cx="100"
+                     cy="100"
+                     r="10"
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                   ></circle>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="100"
+                     x2="100"
+                     y1="50"
+                     y2="90"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="140.71"
+                     x2="109.29"
+                     y1="75.71"
+                     y2="94.29"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="140.71"
+                     x2="109.29"
+                     y1="124.29"
+                     y2="105.71"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="100"
+                     x2="100"
+                     y1="150"
+                     y2="110"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="59.29"
+                     x2="90.71"
+                     y1="124.29"
+                     y2="105.71"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="59.29"
+                     x2="90.71"
+                     y1="75.71"
+                     y2="94.29"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="100"
+                     x2="143.3"
+                     y1="40"
+                     y2="65"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="150"
+                     x2="150"
+                     y1="80"
+                     y2="120"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="143.3"
+                     x2="100"
+                     y1="135"
+                     y2="160"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="56.7"
+                     x2="100"
+                     y1="135"
+                     y2="160"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="50"
+                     x2="50"
+                     y1="120"
+                     y2="80"
+                   ></line>
+                   <line
+                     stroke="#16a34a"
+                     strokeWidth="2"
+                     x1="56.7"
+                     x2="100"
+                     y1="65"
+                     y2="40"
+                   ></line>
+                 </g>
+               </svg>
+             </div>
+           </div>
+   
+           <style jsx>{`
+             .bg-tech {
+               background-image: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+               background-size: cover;
+               background-position: center;
+             }
+             .bg-overlay {
+               background-color: rgba(0, 0, 0, 0.7);
+             }
+           `}</style>
+         </section>
     </div>
   );
 };

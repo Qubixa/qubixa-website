@@ -32,7 +32,7 @@ const Home = () => {
 const stats = [
   { label: "Founded In", value: "2025", icon: <Calendar className="w-5 h-5" /> },
   { label: "Remote Team", value: "100%", icon: <Users className="w-5 h-5" /> },
-  { label: "Projects Completed", value: "50+", icon: <Trophy className="w-5 h-5" /> },
+  { label: "Projects Completed", value: "5+", icon: <Trophy className="w-5 h-5" /> },
   { label: "Client Satisfaction", value: "100%", icon: <Heart className="w-5 h-5" /> },
 ];
 
@@ -97,12 +97,12 @@ const stats = [
         "Enterprise asset management solution for optimal resource tracking.",
       color: "bg-gradient-to-r from-primary-500 to-secondary-500",
     },
-    {
-      name: "Qubixa Speech Pro",
-      description:
-        "AI-powered speech recognition and natural language processing.",
-      color: "bg-gradient-to-r from-accent-500 to-primary-500",
-    },
+    // {
+    //   name: "Qubixa Speech Pro",
+    //   description:
+    //     "AI-powered speech recognition and natural language processing.",
+    //   color: "bg-gradient-to-r from-accent-500 to-primary-500",
+    // },
     {
       name: "AuditEase",
       description:
@@ -131,24 +131,24 @@ const stats = [
       ],
       techStack: ["React", "Node.js", "PostgreSQL", "AWS", "Docker"],
     },
-    {
-      id: "qubixa-speech",
-      name: "Qubixa Speech Pro",
-      number: "002",
-      description: "AI-powered speech recognition and analysis platform",
-      fullDescription:
-        "From concept to launch, we create intuitive and engaging speech recognition applications. Our AI-powered platform provides real-time transcription and sentiment analysis to help you understand your customers better.",
-      images: [
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuCDuN-QgIFh_AFsoKgvSDHYg1pZIlXOwjAYaAzVtkORkWeCn2Bua-fNEsmorhvCPOCX7pISnsVPgdt9dbVgDC8DQmhqqPClA6hV-X8fTRocAcsqipM8X_jPmmZMEB1mstrIec2IS6ZTVSqBgu4pk0S-YYVbLqRjaE5XEhSgWvXrmOUov7wV3QrAwL0jlEOu6rr8tPqC0aaZIgO709Sjq1MhikZnA8N0XuorqIYaU7BQ0p-7wPShH5hXTM8cNdPFhhSsiBa6SDM2IRs",
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuCifJ08dT6-X1rGhyhG3YBFBYF3J3qZYHRQvssEfrR6sg1r3XF7pkEUm7ActmSQTw3EmxnMsyHeY6Ou_g-Uqx4O1wFazRLlC-Pa6eE7P1hbT5-Z2jtj1oDJVdSNytwdHcOIRYEz94rw-GK-PTm3kgR9ApP41jCbX9lGruQ_t8FOYYqDrupH7_W_jQInrwJv51Ks9nMPk9TJda27N1nH3JlIoFNC9gs26Dpl89BOAO4tZcwMHjz5fihj760HZA8P_X_WRAwSz3Wha_w",
-      ],
-      techStack: ["Python", "TensorFlow", "FastAPI", "Redis", "Kubernetes"],
-    },
+    // {
+    //   id: "qubixa-speech",
+    //   name: "Qubixa Speech Pro",
+    //   number: "002",
+    //   description: "AI-powered speech recognition and analysis platform",
+    //   fullDescription:
+    //     "From concept to launch, we create intuitive and engaging speech recognition applications. Our AI-powered platform provides real-time transcription and sentiment analysis to help you understand your customers better.",
+    //   images: [
+    //     "https://lh3.googleusercontent.com/aida-public/AB6AXuCDuN-QgIFh_AFsoKgvSDHYg1pZIlXOwjAYaAzVtkORkWeCn2Bua-fNEsmorhvCPOCX7pISnsVPgdt9dbVgDC8DQmhqqPClA6hV-X8fTRocAcsqipM8X_jPmmZMEB1mstrIec2IS6ZTVSqBgu4pk0S-YYVbLqRjaE5XEhSgWvXrmOUov7wV3QrAwL0jlEOu6rr8tPqC0aaZIgO709Sjq1MhikZnA8N0XuorqIYaU7BQ0p-7wPShH5hXTM8cNdPFhhSsiBa6SDM2IRs",
+    //     "https://lh3.googleusercontent.com/aida-public/AB6AXuCifJ08dT6-X1rGhyhG3YBFBYF3J3qZYHRQvssEfrR6sg1r3XF7pkEUm7ActmSQTw3EmxnMsyHeY6Ou_g-Uqx4O1wFazRLlC-Pa6eE7P1hbT5-Z2jtj1oDJVdSNytwdHcOIRYEz94rw-GK-PTm3kgR9ApP41jCbX9lGruQ_t8FOYYqDrupH7_W_jQInrwJv51Ks9nMPk9TJda27N1nH3JlIoFNC9gs26Dpl89BOAO4tZcwMHjz5fihj760HZA8P_X_WRAwSz3Wha_w",
+    //   ],
+    //   techStack: ["Python", "TensorFlow", "FastAPI", "Redis", "Kubernetes"],
+    // },
     {
       id: "auditease",
       name: "AuditEase",
       tagline: "Effortless Compliance, Powerful Auditing",
-      number: "003",
+      number: "002",
       description: "Smart auditing and compliance management platform",
       fullDescription:
         "AuditEase is a smart auditing and compliance management platform designed to simplify internal audits, ensure regulatory compliance, and provide real-time insights through automated workflows and centralized documentation.",
@@ -174,7 +174,7 @@ const stats = [
       id: "socity-management",
       name: "Socity Management",
       tagline: "Intelligent Asset Management Solution",
-      number: "004",
+      number: "003",
       description: "Comprehensive asset management solution for enterprises",
       fullDescription:
         "We build robust and scalable asset management software tailored to your specific business needs. Our solution provides real-time tracking and automated maintenance scheduling to optimize your operations and maximize asset utilization.",
@@ -198,7 +198,7 @@ const stats = [
       id: "student-hub",
       name: "Qubixa Student Hub",
       tagline: "Next-Gen Student Information System (SIS)",
-      number: "005",
+      number: "004",
       description: "Centralized platform for educational institutions",
       fullDescription:
         "A centralized platform built to manage student lifecycle data, academic performance, attendance, and communication across educational institutions with ease. Streamline administrative tasks and enhance the learning experience.",
@@ -451,7 +451,7 @@ const stats = [
         {/* Image Container */}
         <div className="relative z-10 bg-white rounded-2xl p-4 border border-green-100 shadow-2xl">
           <img
-            src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+            src="./public/Hero image.png"
             alt="Digital Solutions"
             className="w-full h-auto rounded-xl shadow-lg"
           />
@@ -504,7 +504,7 @@ const stats = [
               {/* Main Image Container */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <img
-                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                  src="./public/logoshowing.png"
                   alt="Qubixa Team Collaboration"
                   className="w-full h-[500px] object-cover transform hover:scale-105 transition-transform duration-700"
                 />
@@ -521,7 +521,7 @@ const stats = [
                 className="absolute -bottom-6 -right-6 w-64 h-64 rounded-2xl overflow-hidden shadow-2xl border-4 border-white"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
                   alt="Qubixa Innovation"
                   className="w-full h-full object-cover"
                 />
@@ -723,24 +723,24 @@ const stats = [
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12"
           >
             {[
-              { title: "Web Applications", percentage: "80%", width: "65%" },
+              { title: "Web Applications", percentage: "90%", width: "90%" },
               {
                 title: "Desktop Applications",
-                percentage: "90%",
-                width: "90%",
+                percentage: "85%",
+                width: "85%",
               },
               { title: "Backend Development", percentage: "80%", width: "80%" },
-              { title: "AI Integration", percentage: "40%", width: "40%" },
+              { title: "AI Integration", percentage: "80%", width: "80%" },
               {
                 title: "Mobile App Development",
                 percentage: "80%",
                 width: "55%",
               },
-              { title: "Website Development", percentage: "80%", width: "45%" },
+              { title: "Website Development", percentage: "80%", width: "80%" },
               {
                 title: "Social Media Handling",
                 percentage: "95%",
-                width: "50%",
+                width: "95%",
               },
             ].map((skill, index) => (
               <motion.div
@@ -826,7 +826,7 @@ const stats = [
             className="text-center mb-16"
           >
             <h2 className="font-syne font-bold text-4xl lg:text-5xl text-neutral-800 mb-4">
-              Products in Development
+             Solutions That Empower
             </h2>
             <p className="font-sora text-lg text-neutral-600 max-w-2xl mx-auto">
               Innovative solutions currently being crafted to revolutionize how

@@ -8,7 +8,6 @@ import {
   Clock,
   Send,
   CheckCircle,
-  Linkedin,
   Twitter,
   Github,
   MessageSquare,
@@ -18,6 +17,9 @@ import {
   HelpCircle,
   Info,
   ArrowRight,
+  Linkedin,
+   Instagram, 
+   Facebook 
 } from 'lucide-react';
 
 interface FormData {
@@ -50,13 +52,13 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email Us',
-      details: 'info@qubixa.com',
+      details: 'sales@qubixatech.com',
       description: 'Send us an email and we\'ll respond within 24 hours',
     },
     {
       icon: Phone,
       title: 'Call Us',
-      details: '+91 98765 43210',
+      details: '+91 8369690693',
       description: 'Available Monday to Friday, 9 AM to 6 PM IST',
     },
     {
@@ -74,10 +76,26 @@ const Contact = () => {
   ];
 
   const socialLinks = [
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Github, href: '#', label: 'GitHub' },
+   { 
+      icon: Linkedin, 
+      href: 'https://linkedin.com/company/qubixatech', 
+      label: 'LinkedIn' 
+    },
+    { 
+      icon: Instagram, 
+      href: 'https://www.instagram.com/qubixatech?utm_source=qr&igsh=MTZrcW5kcGE1bTV4eA==', 
+      label: 'Instagram' 
+    },
+    { 
+      icon: Facebook, 
+      href: 'https://www.facebook.com/qubixatech/', 
+      label: 'Facebook' 
+    },
   ];
+
+  const locationAddress = "Pamcharatna Mama Parmanand Marg, Opera House Charni Road, Mumbai 400004 Maharashtra IN";
+  const encodedAddress = encodeURIComponent(locationAddress);
+  const mapSrc = `https://maps.google.com/maps?q=${encodedAddress}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
 
   return (
     <div className="min-h-screen bg-background-light dark:bg-background-dark font-sora text-text-light dark:text-text-dark">
@@ -135,8 +153,8 @@ const Contact = () => {
                   <div className="space-y-12">
                     {/* Section 01: Tell Us About Yourself */}
                     <div>
-                      <h2 className="text-base font-semibold leading-7 font-syne">
-                        <span className="text-primary">01.</span> Tell Us About Yourself
+                      <h2 className="text-base font-semibold leading-7 font-syne text-primary-600">
+                        <span className="text-primary-600">01.</span> Tell Us About Yourself
                       </h2>
                       <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-6">
                         <div className="sm:col-span-3">
@@ -243,8 +261,8 @@ const Contact = () => {
 
                     {/* Section 02: What Can We Help You With? */}
                     <div>
-                      <h2 className="text-base font-semibold leading-7 font-syne">
-                        <span className="text-primary">02.</span> What Can We Help You With?
+                      <h2 className="text-base font-semibold leading-7 font-syne text-primary-600">
+                        <span className="text-primary-600">02.</span> What Can We Help You With?
                       </h2>
                       <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-6">
                         <div className="sm:col-span-3">
@@ -283,8 +301,8 @@ const Contact = () => {
 
                     {/* Section 03: Tell Us About Your Project */}
                     <div>
-                      <h2 className="text-base font-semibold leading-7 font-syne">
-                        <span className="text-primary">03.</span> Tell Us About Your Project
+                      <h2 className="text-base font-semibold leading-7 font-syne text-primary-600">
+                        <span className="text-primary-600">03.</span> Tell Us About Your Project
                       </h2>
                       <div className="mt-8">
                         <label className="block text-sm font-medium leading-6 font-sora" htmlFor="project-description">
@@ -311,12 +329,43 @@ const Contact = () => {
                         whileHover={{ scale: 1.02 }}
                         whileTap={{ scale: 0.98 }}
                         type="submit"
-                        className="w-full flex justify-center py-4 px-4 border border-primary rounded-full shadow-sm text-sm font-semibold text-primary bg-transparent hover:bg-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:text-primary dark:hover:text-white transition-colors duration-300 font-sora"
+                        className="w-full flex justify-center py-4 px-4 border border-primary rounded-full shadow-sm text-sm font-semibold text-primary bg-transparent hover:bg-primary hover:text-green-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:text-primary dark:hover:text-white transition-colors duration-300 font-sora"
                       >
                         Submit Now
                       </motion.button>
-                      <div className="absolute right-0 top-0 bottom-0 flex items-center pr-4 pointer-events-none">
-                        <Edit className="text-text-light dark:text-text-dark" size={20} />
+                    </div>
+
+                    {/* Location Map */}
+                    <div className="mt-12">
+                      <h2 className="text-base font-semibold leading-7 font-syne text-primary-600 mb-6">
+                        Our Location
+                      </h2>
+                      <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden border border-border-light dark:border-border-dark">
+                        <div className="h-96 w-full">
+                          <iframe
+                            src={mapSrc}
+                            width="100%"
+                            height="100%"
+                            style={{ border: 0 }}
+                            allowFullScreen
+                            loading="lazy"
+                            referrerPolicy="no-referrer-when-downgrade"
+                            title="Qubixa Technologies Location"
+                          ></iframe>
+                        </div>
+                        <div className="p-4 bg-background-light dark:bg-background-dark">
+                          <div className="flex items-start space-x-3">
+                            <MapPin className="text-green-500 mt-1 flex-shrink-0" size={20} />
+                            <div>
+                              <h3 className="font-syne font-semibold text-text-light dark:text-text-dark">
+                                Qubixa Technologies
+                              </h3>
+                              <p className="font-sora text-sm text-gray-600 dark:text-gray-400 mt-1">
+                                {locationAddress}
+                              </p>
+                            </div>
+                          </div>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -415,9 +464,10 @@ const Contact = () => {
                     <motion.a
                       key={social.label}
                       href={social.href}
+                      target="_blank"
                       whileHover={{ scale: 1.1 }}
                       whileTap={{ scale: 0.95 }}
-                      className="w-12 h-12 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark rounded-xl flex items-center justify-center text-text-light dark:text-text-dark hover:bg-primary hover:text-white transition-all duration-300"
+                      className="w-12 h-12 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark rounded-xl flex items-center justify-center text-text-light dark:text-text-dark hover:bg-primary hover:text-primary-600 transition-all duration-300"
                       aria-label={social.label}
                     >
                       <social.icon size={20} />
@@ -431,7 +481,7 @@ const Contact = () => {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-20 bg-neutral-50 dark:bg-gray-900">
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
