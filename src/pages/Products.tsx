@@ -813,7 +813,7 @@ const Products = () => {
       techStack: ['React', 'Node.js', 'MySQL', 'AWS', 'Progressive Web App'],
       industries: ['Residential Societies', 'Commercial Complexes', 'Gated Communities'],
       demo: 'Book demonstration',
-      image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'
+      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'
     },
     {
       id: 'accounting-finance',
@@ -839,7 +839,7 @@ const Products = () => {
       techStack: ['React', 'Node.js', 'PostgreSQL', 'AWS', 'Microservices'],
       industries: ['SMEs', 'Enterprises', 'Startups', 'Multinational Companies'],
       demo: 'Book demonstration',
-      image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'
+      image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'
     },
   ];
 

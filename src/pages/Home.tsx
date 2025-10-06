@@ -734,7 +734,7 @@ const stats = [
               {
                 title: "Mobile App Development",
                 percentage: "80%",
-                width: "55%",
+                width: "80%",
               },
               { title: "Website Development", percentage: "80%", width: "80%" },
               {
