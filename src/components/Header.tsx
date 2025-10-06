@@ -26,7 +26,7 @@ const Header = () => {
     { name: 'About', path: '/about' },
     { name: 'Services', path: '/services' },
     { name: 'Products', path: '/products' },
-    { name: 'Contact', path: '/contact' },
+    { name: 'Brochure', path: '/contact' },
   ];
 
   return (
@@ -75,7 +75,7 @@ const Header = () => {
               to="/contact"
               className="bg-primary-600 text-white px-6 py-2 rounded-full font-sora font-medium hover:bg-primary-700 transition-colors duration-300"
             >
-              Get Started
+              Contact
             </Link>
           </nav>
 

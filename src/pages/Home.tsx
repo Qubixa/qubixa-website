@@ -451,7 +451,7 @@ const stats = [
         {/* Image Container */}
         <div className="relative z-10 bg-white rounded-2xl p-4 border border-green-100 shadow-2xl">
           <img
-            src="./public/Hero image.png"
+            src="./heroimage.png"
             alt="Digital Solutions"
             className="w-full h-auto rounded-xl shadow-lg"
           />
@@ -504,7 +504,7 @@ const stats = [
               {/* Main Image Container */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <img
-                  src="./public/logoshowing.png"
+                  src="./logoshowing.png"
                   alt="Qubixa Team Collaboration"
                   className="w-full h-[500px] object-cover transform hover:scale-105 transition-transform duration-700"
                 />
