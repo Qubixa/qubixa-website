@@ -1,10 +1,34 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Linkedin, Instagram, Facebook } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Instagram, Facebook, ChevronUp } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
+  const [isVisible, setIsVisible] = useState(false);
+
+  // Show button when page is scrolled down
+  useEffect(() => {
+    const toggleVisibility = () => {
+      if (window.pageYOffset > 300) {
+        setIsVisible(true);
+      } else {
+        setIsVisible(false);
+      }
+    };
+
+    window.addEventListener('scroll', toggleVisibility);
+
+    return () => window.removeEventListener('scroll', toggleVisibility);
+  }, []);
+
+  // Scroll to top smoothly
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
 
   const footerLinks = {
     company: [
@@ -40,7 +64,23 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-gradient-to-br from-slate-50 to-slate-100 text-gray-800 border-t border-slate-200">
+    <footer className="bg-gradient-to-br from-slate-50 to-slate-100 text-gray-800 border-t border-slate-200 relative">
+      {/* Scroll to Top Button */}
+      <motion.button
+        onClick={scrollToTop}
+        initial={{ opacity: 0, scale: 0 }}
+        animate={{ 
+          opacity: isVisible ? 1 : 0, 
+          scale: isVisible ? 1 : 0 
+        }}
+        whileHover={{ scale: 1.1 }}
+        whileTap={{ scale: 0.9 }}
+        className="fixed bottom-8 left-8 z-50 bg-emerald-600 text-white p-3 rounded-full shadow-lg hover:bg-emerald-700 transition-colors duration-300"
+        aria-label="Scroll to top"
+      >
+        <ChevronUp size={24} />
+      </motion.button>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Main Footer Content */}
         <div className="py-16">
@@ -59,20 +99,6 @@ const Footer = () => {
                 innovative software solutions. We craft intelligent applications
                 that solve real-world problems.
               </p>
-              {/* <div className="space-y-3">
-                <div className="flex items-center space-x-3">
-                  <Mail size={18} className="text-emerald-600" />
-                  <span className="font-sora text-sm text-gray-700">sales@qubixatech.com</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <Phone size={18} className="text-emerald-600" />
-                  <span className="font-sora text-sm text-gray-700">+91 8369690693</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <MapPin size={18} className="text-emerald-600" />
-                  <span className="font-sora text-sm text-gray-700">Mumbai, India</span>
-                </div>
-              </div> */}
             </div>
 
             {/* Company Links */}
