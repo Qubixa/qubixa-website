@@ -176,8 +176,9 @@ const About = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat z-0"
           style={{
-            backgroundImage: 'url("https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80")',
+            backgroundImage: 'url("./about background.jpg")',  
           }}
+          // https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80
         >
           <div className="absolute inset-0 bg-gradient-to-r from-neutral-900/80 to-neutral-800/70"></div>
         </div>
