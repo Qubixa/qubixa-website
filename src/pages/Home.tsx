@@ -1496,24 +1496,24 @@ const Home = () => {
 
   const testimonials = [
     {
-      name: "Rajesh Patel",
-      role: "CEO, TechCorp Solutions",
+      name: "Ashwini Soni ",
+      role: "Relive Dance & Fitness",
       content:
-        "Qubixa transformed our business operations with their innovative asset management solution. The team delivered beyond our expectations.",
+        "Thank you for all your efforts and understanding. It’s a pleasure working with you all. Highly appreciated and surely recommended.",
       rating: 5,
     },
     {
-      name: "Priya Sharma",
-      role: "Director, EduTech Institute",
+      name: "Sanket Chavan",
+      role: "SMD Yoga",
       content:
-        "The Student Hub system revolutionized how we manage our institution. Seamless integration and exceptional support throughout.",
+        "Grateful for the support and dedication. Wonderful experience working with your team. Truly reliable and highly recommended.",
       rating: 5,
     },
     {
-      name: "Amit Kumar",
-      role: "Founder, StartupXYZ",
+      name: "Pradnya Mhatre",
+      role: "Aamhi cyclepremi foundation",
       content:
-        "Working with Qubixa was a game-changer. Their web application development expertise helped us scale rapidly and efficiently.",
+        "Very professional and efficient team. Delivered quality work on time. A pleasure to work with and highly recommended.",
       rating: 5,
     },
   ];
