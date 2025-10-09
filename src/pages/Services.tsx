@@ -154,7 +154,7 @@ const Services = () => {
         'Automation',
         'Monitoring & Maintenance',
       ],
-      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'
+      image: './devops.png'
     },
   ];
 
@@ -187,7 +187,7 @@ const Services = () => {
 
    const addonServices = [
       {
-        category: '🖼️ Offline / Print Promotional Design Services',
+        category: 'Offline / Print Promotional Design Services',
         icon: FileText,
         color: 'from-blue-500 to-cyan-500',
         services: [
@@ -201,7 +201,7 @@ const Services = () => {
         ]
       },
       {
-        category: '💻 Online / Digital Marketing Collateral',
+        category: 'Online / Digital Marketing Collateral',
         icon: Share2,
         color: 'from-green-500 to-emerald-500',
         services: [
@@ -732,7 +732,7 @@ Let's discuss your project requirements and create a solution that drives your b
                    Start Your Project
                  </Link>
                   <Link
-                   to="/contact"
+                   to="/about"
                    className="inline-block px-8 py-4 border-2 border-primary-600 text-primary font-syne font-semibold rounded-full hover:bg-primary hover:text-white transition-colors duration-300"
                  >
                    Learn About Us
