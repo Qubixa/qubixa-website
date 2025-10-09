@@ -1339,43 +1339,43 @@ const Products = () => {
   const pricingPlans = [
     {
       name: 'Starter',
-      price: '$499',
+      price: '₹ 7,999',
       period: 'month',
       description: 'Perfect for small businesses',
       features: [
-        'Up to 5 users',
-        'Basic audit modules',
-        'Standard support',
-        '1GB storage',
-        'Basic reporting'
+      'Custom templates',
+      'Audit history',
+      'Access CSV export',
+      'Email support',
+      'Upto 10 User'
       ],
       popular: false
     },
     {
       name: 'Professional',
-      price: '$899',
+      price: '₹ 14,999',
       period: 'month',
       description: 'Ideal for growing organizations',
       features: [
-        'Up to 20 users',
-        'All audit modules',
-        'Priority support',
-        '10GB storage',
-        'Advanced reporting',
-        'Custom workflows'
+      'White-label branding',
+      'API access',
+      'Dedicated Account Manager',
+      'User management',
+      'SLA-based support',
+      'Audit Review',
+      'Unlimited User'
       ],
       popular: true
     },
     {
       name: 'Enterprise',
-      price: '$1,499',
+      price: '₹ 1,799',
       period: 'month',
       description: 'For large enterprises',
       features: [
-        'Unlimited users',
-        'All audit modules',
-        '24/7 dedicated support',
-        'Unlimited storage',
+        'Access to all tools for 1 audit',
+        'Valid for 30 days includes PDF report & checklist',
+        'Single Audit',
         'Custom integrations',
         'White-label solution',
         'SLA guarantee'
