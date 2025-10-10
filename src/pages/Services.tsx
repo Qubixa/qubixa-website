@@ -739,7 +739,7 @@ Let's discuss your project requirements and create a solution that drives your b
                  </Link>
                </div>
              </div>
-             <div className="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-20">
+             {/* <div className="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-20">
                <svg
                  fill="none"
                  height="200"
@@ -895,12 +895,12 @@ Let's discuss your project requirements and create a solution that drives your b
                    ></line>
                  </g>
                </svg>
-             </div>
+             </div> */}
            </div>
    
            <style jsx>{`
              .bg-tech {
-               background-image: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+               background-image: url("./services.png");
                background-size: cover;
                background-position: center;
              }

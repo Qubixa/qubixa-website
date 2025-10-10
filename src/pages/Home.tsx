@@ -1496,22 +1496,22 @@ const Home = () => {
 
   const testimonials = [
     {
-      name: "Ashwini Soni ",
-      role: "Relive Dance & Fitness",
+      name: "Ashwini Soni (Founder)",
+      role: "Relive Dance & Fitness, Mumbai",
       content:
         "Thank you for all your efforts and understanding. It’s a pleasure working with you all. Highly appreciated and surely recommended.",
       rating: 5,
     },
     {
-      name: "Sanket Chavan",
-      role: "SMD Yoga",
+      name: "Sanket Chavan (Co-Founder)",
+      role: "SMD Yoga, Hong Kong",
       content:
         "Grateful for the support and dedication. Wonderful experience working with your team. Truly reliable and highly recommended.",
       rating: 5,
     },
     {
-      name: "Pradnya Mhatre",
-      role: "Aamhi cyclepremi foundation",
+      name: "Pradnya Mhatre (Founder)",
+      role: "Aamhi cyclepremi foundation, Thane",
       content:
         "Very professional and efficient team. Delivered quality work on time. A pleasure to work with and highly recommended.",
       rating: 5,
@@ -2382,7 +2382,7 @@ const Home = () => {
               </Link>
             </div>
           </div>
-          <div className="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-20">
+          {/* <div className="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-20">
             <svg
               fill="none"
               height="200"
@@ -2538,7 +2538,7 @@ const Home = () => {
                 ></line>
               </g>
             </svg>
-          </div>
+          </div> */}
         </div>
 
         <style jsx>{`
