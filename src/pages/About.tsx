@@ -1063,7 +1063,85 @@ const About = () => {
         </div>
       </section>
 
-    {/* Culture Section */}
+      {/* Culture Section
+      <section className="py-12 sm:py-16 lg:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+            >
+              <div className="inline-flex items-center gap-2 mb-3 sm:mb-4">
+                <span className="w-2 h-2 sm:w-3 sm:h-3 bg-green-500 rounded-full"></span>
+                <p className="text-xs sm:text-sm font-sora font-semibold tracking-wide text-neutral-600">
+                  Our Culture
+                </p>
+              </div>
+              
+              <h2 className="font-syne font-bold text-2xl sm:text-3xl lg:text-4xl text-neutral-800 mb-4 sm:mb-6">
+                Remote-First Excellence
+              </h2>
+              
+              <p className="font-sora text-sm sm:text-base lg:text-lg text-neutral-700 leading-relaxed mb-6 sm:mb-8">
+                At Qubixa, we believe that great work happens when people have the 
+                flexibility to work from where they're most productive. Our remote-first 
+                culture isn't just about location independence – it's about creating 
+                an inclusive environment where everyone can contribute their best work.
+              </p>
+              
+              <div className="grid grid-cols-1 xs:grid-cols-2 gap-3 sm:gap-4">
+                {cultureFeatures.slice(0, 4).map((feature, index) => (
+                  <div key={feature.title} className="flex items-center space-x-2 sm:space-x-3 p-2 sm:p-3 rounded-lg bg-neutral-50">
+                    <div className="w-8 h-8 sm:w-10 sm:h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <feature.icon className="text-green-600 w-3 h-3 sm:w-4 sm:h-4" />
+                    </div>
+                    <div className="min-w-0">
+                      <h4 className="font-syne font-semibold text-neutral-800 text-xs sm:text-sm line-clamp-1">{feature.title}</h4>
+                      <p className="font-sora text-neutral-600 text-xs line-clamp-2">{feature.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              className="relative"
+            >
+              <div className="bg-gradient-to-br from-green-500 to-cyan-500 p-4 sm:p-6 lg:p-8 rounded-xl sm:rounded-2xl text-white shadow-xl">
+                <div className="flex items-center mb-4 sm:mb-6">
+                  <MapPin className="mr-2 sm:mr-3 w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6" />
+                  <h3 className="font-syne font-semibold text-lg sm:text-xl lg:text-2xl">Mumbai Headquarters</h3>
+                </div>
+                
+                <p className="font-sora text-white/90 leading-relaxed mb-4 sm:mb-6 text-xs sm:text-sm lg:text-base">
+                  While we operate remotely, our roots are firmly planted in Mumbai, 
+                  India's financial and technological hub. This gives us access to a 
+                  rich ecosystem of innovation and talent.
+                </p>
+                
+                <div className="grid grid-cols-2 gap-3 sm:gap-4">
+                  <div className="bg-white/10 p-3 sm:p-4 rounded-lg sm:rounded-xl backdrop-blur-sm">
+                    <div className="font-syne font-semibold text-xl sm:text-2xl mb-1">24/7</div>
+                    <div className="font-sora text-xs sm:text-sm text-white/80">Support Coverage</div>
+                  </div>
+                  <div className="bg-white/10 p-3 sm:p-4 rounded-lg sm:rounded-xl backdrop-blur-sm">
+                    <div className="font-syne font-semibold text-xl sm:text-2xl mb-1">5+</div>
+                    <div className="font-sora text-xs sm:text-sm text-white/80">Time Zones</div>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section> */}
+
+       {/* Culture Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">

@@ -91,7 +91,7 @@ const Footer = () => {
                 <img
                   src="/logo.png"
                   alt="Qubixa Logo"
-                  className="h-12 w-auto"
+                  className="h-14 w-auto"
                 />
               </Link>
               <p className="font-sora text-gray-600 mb-6 leading-relaxed">
