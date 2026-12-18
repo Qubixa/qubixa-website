@@ -126,7 +126,6 @@ const Contact = () => {
       icon: MapPin,
       title: "Visit Us",
       details: "316 Preet colony gali number 5, ambala road zirakpur-140603",
-      description: "Remote-first company based in Mumbai",
     },
     {
       icon: Clock,
@@ -153,7 +152,7 @@ const Contact = () => {
       label: "Facebook",
     },
   ];
-  
+
 
   // const locationAddress =
   //   "Pamcharatna Mama Parmanand Marg, Opera House Charni Road, Mumbai 400004 Maharashtra IN";
