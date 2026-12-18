@@ -125,7 +125,7 @@ const Contact = () => {
     {
       icon: MapPin,
       title: "Visit Us",
-      details: "Mumbai, Maharashtra, India",
+      details: "316 Preet colony gali number 5, ambala road zirakpur-140603",
       description: "Remote-first company based in Mumbai",
     },
     {
@@ -154,10 +154,17 @@ const Contact = () => {
     },
   ];
 
-  const locationAddress =
-    "Pamcharatna Mama Parmanand Marg, Opera House Charni Road, Mumbai 400004 Maharashtra IN";
-  const encodedAddress = encodeURIComponent(locationAddress);
-  const mapSrc = `https://maps.google.com/maps?q=${encodedAddress}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+  // const locationAddress =
+  //   "Pamcharatna Mama Parmanand Marg, Opera House Charni Road, Mumbai 400004 Maharashtra IN";
+  // const encodedAddress = encodeURIComponent(locationAddress);
+  // const mapSrc = `https://maps.google.com/maps?q=${encodedAddress}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+
+const locationAddress =
+  "316 Preet Colony, Gali Number 5, Ambala Road, Zirakpur, Punjab 140603, India";
+
+const encodedAddress = encodeURIComponent(locationAddress);
+
+const mapSrc = `https://maps.google.com/maps?q=${encodedAddress}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
 
   return (
     <div className="min-h-screen bg-background-light dark:bg-background-dark font-sora text-text-light dark:text-text-dark">
